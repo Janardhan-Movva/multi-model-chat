@@ -1,0 +1,9 @@
+
+{
+  "name": "Multi-model-chat",
+  "description": "A professional-grade multi-model chat interface allowing seamless switching between Gemini, Llama, Claude, and GPT models via Google Gemini SDK and OpenRouter.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
